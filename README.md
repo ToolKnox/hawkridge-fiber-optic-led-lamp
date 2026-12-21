@@ -153,6 +153,8 @@ plenty. The settings are saved only on a long press.
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-fiber-optic-led-lamp/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=fiber-optic-led-lamp)
 - [Bill of Material (PDF)](docs/Fiber%20Optic%20LED%20Lamp%20with%20WS2812B%20and%20Arduino%20Pro%20Mini%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/Fiber%20Optic%20LED%20Lamp%20with%20WS2812B%20and%20Arduino%20Pro%20Mini%20-%20Build%20Guide.pdf)
 
