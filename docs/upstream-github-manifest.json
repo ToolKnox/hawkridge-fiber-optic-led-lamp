@@ -1,0 +1,53 @@
+{
+ "kind": "github",
+ "repo": "ancalex/Fiber-Optic-LED-Lamp",
+ "commit": "ced0ddc8759bf35ffa1df7346194c17d15c26ce7",
+ "url": "https://github.com/ancalex/Fiber-Optic-LED-Lamp/tree/ced0ddc8759bf35ffa1df7346194c17d15c26ce7",
+ "mirror_dir": "source/upstream/github",
+ "license": "GPL-3.0 (LICENSE file at commit)",
+ "files": [
+  {
+   "path": "Fiber_Optic_LED_Lamp.ino",
+   "mode": "100644",
+   "bytes": 3262,
+   "git_blob_sha": "a62914f405854bd6ea4dc558e1a9923f03ec2643",
+   "sha256": "ea22ec7fe790b04926d6c1bf8e940adff44399961cf64ec5f363613f39203b34"
+  },
+  {
+   "path": "LICENSE",
+   "mode": "100644",
+   "bytes": 35149,
+   "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+   "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+   "path": "README.md",
+   "mode": "100644",
+   "bytes": 180,
+   "git_blob_sha": "57ceab10ab86a4229c040eb231ea64f21f37087f",
+   "sha256": "d09e48fc453f13bcf31c04478dbbe7793a58686aab2765706b7217e60f2ced1c"
+  },
+  {
+   "path": "effect_mode.h",
+   "mode": "100644",
+   "bytes": 9399,
+   "git_blob_sha": "89e947e70b56b573a0a0da7f1ecfe0739ffdd84d",
+   "sha256": "c58e058aa64e5dc3ceba0cb2033bec39b85a150e077a92bd747c676919435b5d"
+  },
+  {
+   "path": "palette_mode.h",
+   "mode": "100644",
+   "bytes": 7081,
+   "git_blob_sha": "ad056fc1011d3ddcd3fa43f6f09ebfe389674364",
+   "sha256": "82f641e0feec191aea395c3c12f32006b6f9597563bb199fcdc488f0b75a11c4"
+  },
+  {
+   "path": "solid_color_mode.h",
+   "mode": "100644",
+   "bytes": 1040,
+   "git_blob_sha": "9081ae7314b0a9fccd5d2be56683d579b5ec4839",
+   "sha256": "10ac437b3fb44a37e586af9745e1cafe0c743c8ca20d964ff15da977e4ec569f"
+  }
+ ],
+ "excluded_from_mirror": []
+}

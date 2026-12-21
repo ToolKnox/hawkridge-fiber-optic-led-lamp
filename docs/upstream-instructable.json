@@ -1,0 +1,707 @@
+{
+    "favorites": 1069,
+    "featureFlag": true,
+    "keywords": [
+        "Fiber Optics",
+        "Arduino",
+        "Arduino Pro Mini",
+        "WS2812",
+        "LED Lamp",
+        "Lamp",
+        "3D Printing",
+        "tinkercad",
+        "Tinker3D"
+    ],
+    "commentingEnabled": true,
+    "homePageFeaturedBy": "randofo",
+    "urlString": "Fiber-Optic-LED-Lamp",
+    "downloadUrl": "https://content.instructables.com/FR2/56K3/KKGVA2OW/FR256K3KKGVA2OW.jpg",
+    "publishDate": "2021-01-28 09:11:01.0",
+    "usesAutodeskSoftware": false,
+    "showUrl": "/Fiber-Optic-LED-Lamp/",
+    "title": "Fiber Optic LED Lamp",
+    "type": "Step by Step",
+    "locale": "en_US",
+    "homePageFeatureGiftSent": false,
+    "indexTags": [
+        "internal",
+        "tinkercad",
+        "TinkerExternal",
+        "Tinker3D"
+    ],
+    "coverImage": {
+        "image": true,
+        "embedType": "NONE",
+        "name": "FGLRHMMKKGV9Y5X.jpeg",
+        "modifiedDate": "2021-01-28 09:10:57.0",
+        "width": 3573,
+        "mosaic": false,
+        "downloadUrl": "https://content.instructables.com/FR2/56K3/KKGVA2OW/FR256K3KKGVA2OW.jpg",
+        "imageNotes": [],
+        "id": "FR256K3KKGVA2OW",
+        "height": 2977
+    },
+    "maxStepsAllowed": 151,
+    "id": "EMYL91UKKE0EFET",
+    "editVersion": 933,
+    "homePageFeaturedDate": "2021-01-28 13:19:00.0",
+    "views": 71019,
+    "hideFromSearchEngine": false,
+    "numStepsByWordCount": 2,
+    "featuredBy": "randofo",
+    "comments": 257,
+    "finalistContestEntries": [{
+        "onlyUS": false,
+        "bannerUrlMedium": "https://content.instructables.com/F8O/0AA3/KIOKG4PZ/F8O0AA3KIOKG4PZ.jpg",
+        "urlString": "freeforall",
+        "bannerUrl": "https://content.instructables.com/F8O/0AA3/KIOKG4PZ/F8O0AA3KIOKG4PZ.jpg",
+        "bannerFileId": "F8O0AA3KIOKG4PZ",
+        "title": "Anything Goes Contest",
+        "locale": "en_US",
+        "type": "CONTEST",
+        "studentPrizeCount": 0,
+        "prizeCount": 33,
+        "bannerUrlLarge": "https://content.instructables.com/F8O/0AA3/KIOKG4PZ/F8O0AA3KIOKG4PZ.jpg",
+        "prizeLevel": "First Prize",
+        "studentOnly": false,
+        "indexTags": ["internal"],
+        "bannerUrlSmall": "https://content.instructables.com/F8O/0AA3/KIOKG4PZ/F8O0AA3KIOKG4PZ.jpg",
+        "hasAppleProducts": false,
+        "id": "V3RL4WIKH69R9M2",
+        "state": "closed",
+        "deadline": "2021-02-08 23:59:00",
+        "startDate": "2020-12-14 00:00:00",
+        "resourceType": "InstructablesContest"
+    }],
+    "author": {
+        "downloadUrl": "https://content.instructables.com/FPN/581W/LOIMLHKQ/FPN581WLOIMLHKQ.jpg",
+        "about": "",
+        "id": "MLGYTB1HCJOGBJ6",
+        "screenName": "andrei.erdei",
+        "isAdmin": false,
+        "followersCount": 647,
+        "recent": [
+            {
+                "urlString": "Just-Hues-an-Ultraminimalist-Perpetual-Monthly-LED",
+                "downloadUrl": "https://content.instructables.com/FLJ/V0IW/M3N1D8HC/FLJV0IWM3N1D8HC.jpg",
+                "title": "Just Hues: an Ultraminimalist Perpetual Monthly LED Calendar"
+            },
+            {
+                "urlString": "3D-Printed-Game-of-Life-a-Mesmerizing-LED-Light-Sh",
+                "downloadUrl": "https://content.instructables.com/FPW/1H2J/LZ5KNAH4/FPW1H2JLZ5KNAH4.jpg",
+                "title": "3D-Printed Game of Life: a Mesmerizing LED Light Show"
+            },
+            {
+                "urlString": "3D-Print-and-Play-EROMINO-WIS-the-Word-Game-Design",
+                "downloadUrl": "https://content.instructables.com/FK6/DI8A/LYCZSIZZ/FK6DI8ALYCZSIZZ.jpg",
+                "title": "3D Print and Play ⏊E⏊ROMINO ⏊WIS⏊: the Word Game Designed Around the T-tetromino"
+            },
+            {
+                "urlString": "Turn-Words-Into-Art-Design-3D-Print-a-Personalized",
+                "downloadUrl": "https://content.instructables.com/FMT/JOU5/LXDJ6X3X/FMTJOU5LXDJ6X3X.jpg",
+                "title": "Turn Words Into Art: Design & 3D Print a Personalized Word Cloud Message"
+            }
+        ]
+    },
+    "sponsoredFlag": false,
+    "steps": [
+        {
+            "stepIndex": 0,
+            "wordCount": 112,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "main3.jpg",
+                    "modifiedDate": "2021-01-28 07:46:03.0",
+                    "width": 3573,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FGL/RHMM/KKGV9Y5X/FGLRHMMKKGV9Y5X.jpg",
+                    "imageNotes": [],
+                    "id": "FGLRHMMKKGV9Y5X",
+                    "height": 3378
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "main1.jpg",
+                    "modifiedDate": "2021-01-28 07:45:56.0",
+                    "width": 2044,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F4E/1X68/KKGV9Y5U/F4E1X68KKGV9Y5U.jpg",
+                    "imageNotes": [],
+                    "id": "F4E1X68KKGV9Y5U",
+                    "height": 1971
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "main2.jpg",
+                    "modifiedDate": "2021-01-28 07:45:59.0",
+                    "width": 2073,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FIY/ODUP/KKGV9Y5W/FIYODUPKKGV9Y5W.jpg",
+                    "imageNotes": [],
+                    "id": "FIYODUPKKGV9Y5W",
+                    "height": 2061
+                }
+            ],
+            "showUrl": "/Fiber-Optic-LED-Lamp/",
+            "id": "SKKPK6LKKE0EFES",
+            "title": "Fiber Optic LED Lamp",
+            "body": "<p>This LED lamp is in a way a continuation of my previous project \"<a href=\"https://www.instructables.com/Fiber-Optic-and-LEDs-a-Wall-Decoration/\" rel=\"noopener noreferrer\">Fiber Optic and LEDs - a Wall Decoration<\/a>\", I think a natural one, I wanted to make something simpler, easier to do, that would be available to many of you. The \"mechanical\" parts of the lamp are 3D printed, the electronic part is simple and the plastic optical fiber is eye catching. The shape of the lamp is inspired by Helder Santos' project \"<a href=\"https://cults3d.com/en/3d-model/home/square-led-lamp\" rel=\"nofollow noopener noreferrer\">Square LED Lamp<\/a>\" and the arrangement of the optical fibers is very similar to that of my project mentioned above. I will show you in this instructable how easy it is to make this LED lamp.<\/p>",
+            "url": "https://www.instructables.com/Fiber-Optic-LED-Lamp/"
+        },
+        {
+            "stepIndex": 1,
+            "wordCount": 79,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "frame.jpg",
+                    "modifiedDate": "2021-01-26 12:09:21.0",
+                    "width": 2048,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FGC/8995/KKE0EPS3/FGC8995KKE0EPS3.jpg",
+                    "imageNotes": [],
+                    "id": "FGC8995KKE0EPS3",
+                    "height": 1800
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "cover.jpg",
+                    "modifiedDate": "2021-01-26 12:09:17.0",
+                    "width": 2020,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F2T/RHPD/KKE0EPS2/F2TRHPDKKE0EPS2.jpg",
+                    "imageNotes": [],
+                    "id": "F2TRHPDKKE0EPS2",
+                    "height": 1657
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "support.jpg",
+                    "modifiedDate": "2021-01-26 12:09:25.0",
+                    "width": 2462,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FGP/TK93/KKE0EPSA/FGPTK93KKE0EPSA.jpg",
+                    "imageNotes": [],
+                    "id": "FGPTK93KKE0EPSA",
+                    "height": 1512
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "pin.jpg",
+                    "modifiedDate": "2021-01-26 12:09:23.0",
+                    "width": 1280,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FS0/Y9GP/KKE0EPS4/FS0Y9GPKKE0EPS4.jpg",
+                    "imageNotes": [],
+                    "id": "FS0Y9GPKKE0EPS4",
+                    "height": 1254
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "all_prints.jpg",
+                    "modifiedDate": "2021-01-26 12:09:14.0",
+                    "width": 2101,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F1C/M4Z8/KKE0EPS1/F1CM4Z8KKE0EPS1.jpg",
+                    "imageNotes": [],
+                    "id": "F1CM4Z8KKE0EPS1",
+                    "height": 1800
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "fibre.jpg",
+                    "modifiedDate": "2021-01-28 00:12:03.0",
+                    "width": 1772,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F58/KK8T/KKFFUXR1/F58KK8TKKFFUXR1.jpg",
+                    "imageNotes": [],
+                    "id": "F58KK8TKKFFUXR1",
+                    "height": 1617
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "leds.jpg",
+                    "modifiedDate": "2021-01-26 12:00:08.0",
+                    "width": 2349,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FQZ/TP8I/KKE0EO8K/FQZTP8IKKE0EO8K.jpg",
+                    "imageNotes": [],
+                    "id": "FQZTP8IKKE0EO8K",
+                    "height": 1259
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "pro mini.jpg",
+                    "modifiedDate": "2021-01-26 12:00:13.0",
+                    "width": 1744,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FA1/U1EH/KKE0EOA4/FA1U1EHKKE0EOA4.jpg",
+                    "imageNotes": [],
+                    "id": "FA1U1EHKKE0EOA4",
+                    "height": 1396
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "button.jpg",
+                    "modifiedDate": "2021-01-26 12:00:04.0",
+                    "width": 1090,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FF1/6SKT/KKE0EO8I/FF16SKTKKE0EO8I.jpg",
+                    "imageNotes": [],
+                    "id": "FF16SKTKKE0EO8I",
+                    "height": 867
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "cable.jpg",
+                    "modifiedDate": "2021-01-26 12:00:06.0",
+                    "width": 1817,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FZH/IZNP/KKE0EO8J/FZHIZNPKKE0EO8J.jpg",
+                    "imageNotes": [],
+                    "id": "FZHIZNPKKE0EO8J",
+                    "height": 1353
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "power.jpg",
+                    "modifiedDate": "2021-01-26 12:00:11.0",
+                    "width": 2603,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F34/3BQT/KKE0EOA3/F343BQTKKE0EOA3.jpg",
+                    "imageNotes": [],
+                    "id": "F343BQTKKE0EOA3",
+                    "height": 1513
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FPM/3OOQ/KKML1QS8/forge-derivs/1/Body---Fiber-Optic-LED-Lamp.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Body---Fiber-Optic-LED-Lamp.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-02-01 12:30:25.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FLV/SAVD/KKML28WL/FLVSAVDKKML28WL.png",
+                        "imageNotes": [],
+                        "id": "FLVSAVDKKML28WL",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Body - Fiber Optic LED Lamp.stl",
+                    "modifiedDate": "2021-02-01 12:28:46.0",
+                    "downloadUrl": "https://content.instructables.com/FPM/3OOQ/KKML1QS8/FPM3OOQKKML1QS8.stl",
+                    "id": "FPM3OOQKKML1QS8",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FPM/3OOQ/KKML1QS8/FPM3OOQKKML1QS8.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FQA/WT0V/KKML1QS9/forge-derivs/1/Cover---Fiber-Optic-LED-Lamp.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Cover---Fiber-Optic-LED-Lamp.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-02-01 12:30:24.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FA9/UUAQ/KKML25XC/FA9UUAQKKML25XC.png",
+                        "imageNotes": [],
+                        "id": "FA9UUAQKKML25XC",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Cover - Fiber Optic LED Lamp.stl",
+                    "modifiedDate": "2021-02-01 12:28:46.0",
+                    "downloadUrl": "https://content.instructables.com/FQA/WT0V/KKML1QS9/FQAWT0VKKML1QS9.stl",
+                    "id": "FQAWT0VKKML1QS9",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FQA/WT0V/KKML1QS9/FQAWT0VKKML1QS9.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F49/40RY/KKML1QSA/forge-derivs/1/Pin---Fiber-Optic-LED-Lamp.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Pin---Fiber-Optic-LED-Lamp.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-02-01 12:30:24.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FGE/1UV1/KKML25XE/FGE1UV1KKML25XE.png",
+                        "imageNotes": [],
+                        "id": "FGE1UV1KKML25XE",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Pin - Fiber Optic LED Lamp.stl",
+                    "modifiedDate": "2021-02-01 12:28:47.0",
+                    "downloadUrl": "https://content.instructables.com/F49/40RY/KKML1QSA/F4940RYKKML1QSA.stl",
+                    "id": "F4940RYKKML1QSA",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F49/40RY/KKML1QSA/F4940RYKKML1QSA.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FFZ/SJP7/KKML1QSB/forge-derivs/1/Support---Fiber-Optic-LED-Lamp.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Support---Fiber-Optic-LED-Lamp.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-02-01 12:30:24.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FCS/N04W/KKML1SAO/FCSN04WKKML1SAO.png",
+                        "imageNotes": [],
+                        "id": "FCSN04WKKML1SAO",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Support - Fiber Optic LED Lamp.stl",
+                    "modifiedDate": "2021-02-01 12:28:48.0",
+                    "downloadUrl": "https://content.instructables.com/FFZ/SJP7/KKML1QSB/FFZSJP7KKML1QSB.stl",
+                    "id": "FFZSJP7KKML1QSB",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FFZ/SJP7/KKML1QSB/FFZSJP7KKML1QSB.stl",
+                    "embedHost": "instructables.com"
+                }
+            ],
+            "showUrl": "/Fiber-Optic-LED-Lamp/step1/Parts-Materials-Needed/",
+            "id": "SYIHEBPKKE0EH5L",
+            "title": "Parts, Materials Needed\u2026",
+            "body": "<ul> <li>3D printed pieces, files are on tinkercad; <iframe frameborder=\"0\" height=\"350\" marginheight=\"0\" marginwidth=\"0\" scrolling=\"no\" src=\"https://www.tinkercad.com/embed/f0MD804Db49?editbtn=1\" width=\"560\"><\/iframe><\/li> <li><a href=\"https://www.amazon.com/Sewaint-6-6ft-Plastic-Source-0-06in/dp/B08CRRTJ4J/ref=sr_1_2\" rel=\"nofollow noopener noreferrer\">Side-glow plastic optical fiber<\/a> 3 mm thick, about 5m;<\/li> <li><a href=\"https://www.amazon.com/HJHX-Individually-Addressable-Flexible-IP30-Black/dp/B08NXFG4Q3/ref=sr_1_8\" rel=\"nofollow noopener noreferrer\">Addressable WS2812 LEDs<\/a> (from a strip of 60 led/m) 32pcs;<\/li> <li><a href=\"https://www.amazon.com/Arducam-Atmega328-Development-Compatible-Arduino/dp/B01981EBBA/ref=sr_1_37\" rel=\"nofollow noopener noreferrer\">Arduino Mini Pro<\/a> 5V microcontroller 1pc;<\/li> <li><a href=\"https://www.amazon.com/12127-3-Tactile-Button-Switch-12x12x7-3mm/dp/B07X3HH6GF/ref=sr_1_1\" rel=\"nofollow noopener noreferrer\">Push button<\/a> 12x12x7.3 mm 1pc;<\/li> <li><a href=\"https://www.amazon.com/JacobsParts-Adapter-Female-Pigtails-Security/dp/B00QJAW9F4/ref=sr_1_15\" rel=\"nofollow noopener noreferrer\">5V power cable<\/a> with DC plug 5.5x2.5mm 1pc;<\/li> <li><a href=\"https://www.amazon.com/Adapter-100V-240V-Charger-Recorder-Bluetooth/dp/B08C4MVLZ1/ref=sr_1_3\" rel=\"nofollow noopener noreferrer\">5v/1A power supply<\/a> with 5.5x2.5mm male plug 1pc;<\/li><\/ul><p>And a few small things: wires, heat-shrinkable tubes for connections and hot glue.<\/p><p>If you are not used to tinkercad you have the stl files below:<\/p>",
+            "url": "https://www.instructables.com/Fiber-Optic-LED-Lamp/step1/Parts-Materials-Needed/"
+        },
+        {
+            "stepIndex": 2,
+            "wordCount": 10,
+            "files": [{
+                "image": true,
+                "embedType": "NONE",
+                "name": "schematics.png",
+                "modifiedDate": "2021-01-27 23:19:28.0",
+                "width": 1222,
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/F18/YRJT/KKFFUXED/F18YRJTKKFFUXED.png",
+                "imageNotes": [],
+                "id": "F18YRJTKKFFUXED",
+                "height": 1092
+            }],
+            "showUrl": "/Fiber-Optic-LED-Lamp/step2/Electronic-Schematics/",
+            "id": "S3AQT5FKKE0EIAQ",
+            "title": "Electronic Schematics",
+            "body": "<p>Particularly simple as you can see in the graphic above<\/p>",
+            "url": "https://www.instructables.com/Fiber-Optic-LED-Lamp/step2/Electronic-Schematics/"
+        },
+        {
+            "stepIndex": 3,
+            "wordCount": 306,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "printing.jpg",
+                    "modifiedDate": "2021-01-26 12:15:40.0",
+                    "width": 3121,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F35/TV80/KKE0EQMT/F35TV80KKE0EQMT.jpg",
+                    "imageNotes": [],
+                    "id": "F35TV80KKE0EQMT",
+                    "height": 1822
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "leds.jpg",
+                    "modifiedDate": "2021-01-26 12:37:41.0",
+                    "width": 2580,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FVZ/PPQM/KKE0ETEN/FVZPPQMKKE0ETEN.jpg",
+                    "imageNotes": [],
+                    "id": "FVZPPQMKKE0ETEN",
+                    "height": 1662
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "c1.jpg",
+                    "modifiedDate": "2021-01-26 12:37:08.0",
+                    "width": 2787,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FV9/MLIK/KKE0ETAZ/FV9MLIKKKE0ETAZ.jpg",
+                    "imageNotes": [],
+                    "id": "FV9MLIKKKE0ETAZ",
+                    "height": 1693
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "c2.jpg",
+                    "modifiedDate": "2021-01-26 12:37:11.0",
+                    "width": 2230,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F1N/YWGG/KKE0ETB0/F1NYWGGKKE0ETB0.jpg",
+                    "imageNotes": [],
+                    "id": "F1NYWGGKKE0ETB0",
+                    "height": 1659
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "c3.jpg",
+                    "modifiedDate": "2021-01-26 12:37:15.0",
+                    "width": 2830,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F7P/SZT2/KKE0ETCQ/F7PSZT2KKE0ETCQ.jpg",
+                    "imageNotes": [],
+                    "id": "F7PSZT2KKE0ETCQ",
+                    "height": 1490
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "c4.jpg",
+                    "modifiedDate": "2021-01-26 12:37:17.0",
+                    "width": 2100,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FFX/Z22A/KKE0ETCR/FFXZ22AKKE0ETCR.jpg",
+                    "imageNotes": [],
+                    "id": "FFXZ22AKKE0ETCR",
+                    "height": 1800
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "c5.jpg",
+                    "modifiedDate": "2021-01-26 12:37:20.0",
+                    "width": 2864,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FF2/IVG0/KKE0ETCS/FF2IVG0KKE0ETCS.jpg",
+                    "imageNotes": [],
+                    "id": "FF2IVG0KKE0ETCS",
+                    "height": 1668
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "c6.jpg",
+                    "modifiedDate": "2021-01-26 12:37:23.0",
+                    "width": 2070,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FAN/5XHP/KKE0ETCT/FAN5XHPKKE0ETCT.jpg",
+                    "imageNotes": [],
+                    "id": "FAN5XHPKKE0ETCT",
+                    "height": 1417
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "c7.jpg",
+                    "modifiedDate": "2021-01-26 12:37:25.0",
+                    "width": 3021,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FA0/L15T/KKE0ETCU/FA0L15TKKE0ETCU.jpg",
+                    "imageNotes": [],
+                    "id": "FA0L15TKKE0ETCU",
+                    "height": 1583
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "c8.jpg",
+                    "modifiedDate": "2021-01-26 12:37:29.0",
+                    "width": 2450,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FRX/G8AG/KKE0ETEK/FRXG8AGKKE0ETEK.jpg",
+                    "imageNotes": [],
+                    "id": "FRXG8AGKKE0ETEK",
+                    "height": 1644
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "c9.jpg",
+                    "modifiedDate": "2021-01-26 12:37:32.0",
+                    "width": 3200,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F0Q/O27X/KKE0ETEL/F0QO27XKKE0ETEL.jpg",
+                    "imageNotes": [],
+                    "id": "F0QO27XKKE0ETEL",
+                    "height": 1800
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "c10.jpg",
+                    "modifiedDate": "2021-01-26 12:37:37.0",
+                    "width": 1862,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FIV/5W5T/KKE0ETEM/FIV5W5TKKE0ETEM.jpg",
+                    "imageNotes": [],
+                    "id": "FIV5W5TKKE0ETEM",
+                    "height": 1800
+                }
+            ],
+            "showUrl": "/Fiber-Optic-LED-Lamp/step3/Construction/",
+            "id": "SEOU38IKKE0EISL",
+            "title": "\u200bConstruction",
+            "body": "<p>I started with the 3D printing of the components, it takes quite a long time so in the meantime I was able to make the connections between the pieces of LED strip. It is good to check the correct operation of the LEDs before mounting the soldered pieces as in step3 of the project \"<a href=\"https://www.instructables.com/Fiber-Optic-and-LEDs-a-Wall-Decoration/\" rel=\"noopener noreferrer\">Fiber Optic and LEDs - a Wall Decoration<\/a>\" (I just changed the value DATA PIN to 5 and NUM_LEDS to 32 in the test code).<\/p><p>After finishing the printing of the frame, the hardest part followed: ) fitting and fixing the four pieces of 8 LEDs each in the channels of the lamp frame. I loosened the protective plastic of the self-adhesive layer of the LEDstrip and for the best and most precise fixation I also used a few fiber optic ends inserted through the side holes. Then I slowly untied the protective layer and by pressing the strip to the frame, I fixed it. You can see the operation more clearly in the photos above.<\/p><p>This operation was followed by inserting in the side holes some pieces of plastic optical fiber. I cut the pieces as perpendicular as possible using the same template as in the \"<a href=\"https://www.instructables.com/Fiber-Optic-and-LEDs-a-Wall-Decoration/\" rel=\"noopener noreferrer\">Fiber Optic and LEDs - a Wall Decoration<\/a>\" project. 8 pieces of fiber, so a total of 16 pieces, of different lengths join the pairs of holes that are at the same distance from the sides of the lamp frame, as in the photos above.<\/p><p>I made the rest of the connections according to the electronic schematics and then I mounted the lamp support and fixed it with a lot of hot glue, I fixed the touch button also with hot glue (not before mounting the push pin) and I fixed the Arduino Pro Mini module in the place provided by the support.<\/p><p>That's all!<\/p>",
+            "url": "https://www.instructables.com/Fiber-Optic-LED-Lamp/step3/Construction/"
+        },
+        {
+            "stepIndex": 4,
+            "wordCount": 245,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "ft232.jpg",
+                    "modifiedDate": "2021-01-27 12:21:01.0",
+                    "width": 1335,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FNN/XLTZ/KKFFUECX/FNNXLTZKKFFUECX.jpg",
+                    "imageNotes": [],
+                    "id": "FNNXLTZKKFFUECX",
+                    "height": 960
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "programming.jpg",
+                    "modifiedDate": "2021-01-27 12:21:03.0",
+                    "width": 2774,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FUY/N8OA/KKFFUECZ/FUYN8OAKKFFUECZ.jpg",
+                    "imageNotes": [],
+                    "id": "FUYN8OAKKFFUECZ",
+                    "height": 2083
+                }
+            ],
+            "showUrl": "/Fiber-Optic-LED-Lamp/step4/The-Software/",
+            "id": "SNKD8BYKKE0EJAO",
+            "title": "The Software",
+            "body": "<p>The final step in building the lamp was to upload the program to the Arduino micro controller. I used an USB to Serial module with the FT232RL chip connected as you can see in the photos above. Of course you can upload the code with other USB to Serial adapters. There are a lot of howto's online about programming the Arduino Pro Mini.<\/p><p>The source code of the program is <a href=\"https://github.com/ancalex/Fiber-Optic-LED-Lamp\" rel=\"nofollow noopener noreferrer\">on github<\/a>, you can download it from there.<\/p><p>A few words about the program...<\/p><p>The lamp works in three main modes that can be selected by double-clicking on the push button: solid color mode (and with the breath effect), palette mode and effects mode. With a simple click in solid color mode you can choose different colors (9 colors) also with the breath effect, in palette mode you can choose several color palettes that are taken from <a href=\"http://fastled.io/tools/paletteknife/\" rel=\"nofollow noopener noreferrer\">PaletteKnife for FastLED<\/a> and in effect mode\u2026some effects :)<\/p><p>The program is essentially an adaptation of the codes from <a href=\"https://codebender.cc/sketch:99494#FastLed%20Breath.ino\" rel=\"nofollow noopener noreferrer\">FastLED Breath<\/a> for the breath effect, from <a href=\"https://gist.github.com/hsiboy/fe91fa561373ef964bd7\" rel=\"nofollow noopener noreferrer\">palettes with button control<\/a> for the different color palettes and the code from <a href=\"https://github.com/marmilicious/FastLED_examples/blob/master/DemoReel100_with_button.ino\" rel=\"nofollow noopener noreferrer\">DemoReel100 with button<\/a> for effects. For putting the Arduino Pro Mini to sleep, with a double click, I was inspired by this <a href=\"https://thekurks.net/blog/2018/1/24/guide-to-arduino-sleep-mode\" rel=\"nofollow noopener noreferrer\">article<\/a>. Also, at this moment (double click) the current operating mode is saved but also the settings from each operating mode.<\/p><p>External libraries I used (sleep.h and EEPROM.h are among Arduino's internal libraries) are <a href=\"https://github.com/FastLED/FastLED\" rel=\"nofollow noopener noreferrer\">FastLED<\/a> and <a href=\"https://github.com/poelstra/arduino-multi-button\" rel=\"nofollow noopener noreferrer\">ArduinoMultiButton<\/a>.<\/p>",
+            "url": "https://www.instructables.com/Fiber-Optic-LED-Lamp/step4/The-Software/"
+        },
+        {
+            "stepIndex": 5,
+            "wordCount": 16,
+            "files": [],
+            "showUrl": "/Fiber-Optic-LED-Lamp/step5/Using-the-Lamp/",
+            "id": "S7SF92KKKFFU0YW",
+            "title": "Using the Lamp",
+            "body": "<p>In the video below you can see in more detail how the lamp can be used.<\/p><iframe allowfullscreen frameborder=\"0\" height=\"315\" src=\"https://www.youtube.com/embed/mgWMfuey2iw\" width=\"560\"><\/iframe>",
+            "url": "https://www.instructables.com/Fiber-Optic-LED-Lamp/step5/Using-the-Lamp/"
+        },
+        {
+            "stepIndex": 6,
+            "wordCount": 176,
+            "files": [],
+            "showUrl": "/Fiber-Optic-LED-Lamp/step6/Some-Conclusions/",
+            "id": "S6L9Q1OKKFFU15K",
+            "title": "Some Conclusions",
+            "body": "<p>I have to admit that I built this lamp for myself, I wanted to have something special :)<\/p><p>I put the lamp on the bedside table, I have been using it for a few days and I really like it. I am very satisfied with how the construction succeeded. However, maybe I will make some changes in the future\u2026<\/p><p>For example in color palette mode I would make the brightness lower or choose color palettes with lower brightness. I would add a few more effects, I really liked the noise effect in my \"<a href=\"https://www.instructables.com/Fiber-Optic-and-LEDs-a-Wall-Decoration/\" rel=\"noopener noreferrer\">Fiber Optic and LEDs - a Wall Decoration<\/a>\" project, I'm thinking of adding it to the effects mode. I could also power the LED strip through a MOSFET transistor as I did in my \"<a href=\"https://www.instructables.com/Safety-Armband-with-ATtiny85-and-WS2812/\" rel=\"noopener noreferrer\">Safety Armband<\/a>\" project and thus greatly reduce the idle consumption of the lamp. Now if I turn it off with a double click, the lamp consumes about 30 mA and in operation I measured a maximum of 400 mA.<\/p><p>I look forward to your reactions and questions as always.<\/p>",
+            "url": "https://www.instructables.com/Fiber-Optic-LED-Lamp/step6/Some-Conclusions/"
+        }
+    ],
+    "classifications": [
+        {
+            "channels": [{
+                "name": "leds",
+                "title": "LEDs",
+                "type": "channel"
+            }],
+            "name": "circuits",
+            "title": "Circuits",
+            "type": "category"
+        },
+        {
+            "channels": [{
+                "name": "electronics",
+                "title": "Electronics",
+                "type": "subject"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "art",
+                "title": "Art",
+                "type": "subject"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "university",
+                "title": "University+",
+                "type": "grade"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "12",
+                "title": "12",
+                "type": "grade"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "11",
+                "title": "11",
+                "type": "grade"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "10",
+                "title": "10",
+                "type": "grade"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        }
+    ],
+    "license": {
+        "fullName": "Attribution-NonCommercial-ShareAlike",
+        "shortName": "by-nc-sa",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "editUrl": "/editInstructable/edit/EMYL91UKKE0EFET",
+    "modifiedDate": "2023-01-27 12:29:14.0",
+    "fullAccessFlag": false,
+    "homePageFeatureFlag": true,
+    "files": [],
+    "suppliesFiles": [],
+    "status": "PUBLISHED",
+    "featuredDate": "2021-01-28 13:18:57.0"
+}

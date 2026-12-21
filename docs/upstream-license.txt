@@ -1,0 +1,4 @@
+Instructables licence field: Attribution-NonCommercial-ShareAlike (by-nc-sa) - https://creativecommons.org/licenses/by-nc-sa/4.0/
+Article: https://www.instructables.com/Fiber-Optic-LED-Lamp/ by andrei.erdei. Covers the article text, the attached print files and the author photos.
+Code: GPL-3.0, https://github.com/ancalex/Fiber-Optic-LED-Lamp (LICENSE at commit ced0ddc, mirrored at source/upstream/github/LICENSE).
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt
